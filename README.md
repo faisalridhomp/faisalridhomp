@@ -25,6 +25,8 @@ actually sellable. Read-only, no wallet connect, plain-language verdicts.
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust"/>
+<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go"/>
 <img src="https://img.shields.io/badge/BNB_Chain-F0B90B?style=for-the-badge&logo=binance&logoColor=black" alt="BNB Chain"/>
 <img src="https://img.shields.io/badge/Solana-9945FF?style=for-the-badge&logo=solana&logoColor=white" alt="Solana"/>
 <img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white" alt="Ethereum"/>
@@ -54,6 +56,14 @@ actually sellable. Read-only, no wallet connect, plain-language verdicts.
   Python, stdlib only. Parses the SPL mint layout to check mint/freeze
   authority and returns an AMAN / HATI-HATI / JANGAN verdict, with unit
   tests.
+- **[evm-selector-tool](https://github.com/faisalridhomp/evm-selector-tool)** —
+  Rust, zero dependencies. EVM function selectors and event topics with
+  Keccak-256 implemented from scratch (original Keccak padding, not NIST
+  SHA3), batch mode, with test vectors.
+- **[rpc-health-checker](https://github.com/faisalridhomp/rpc-health-checker)** —
+  Go, standard library only. Concurrent health check for EVM JSON-RPC
+  endpoints: chain id, latest block, latency, fastest-first table and
+  JSON output, with unit tests.
 - **[cek-dulu](https://github.com/faisalridhomp/cek-dulu)** — paste a
   Solana mint, get a plain-Indonesian safety verdict with live CoinGecko
   onchain data, Solana RPC and Rupiah prices. Superteam x CoinGecko
