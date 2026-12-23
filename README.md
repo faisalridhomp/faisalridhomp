@@ -1,4 +1,13 @@
-# Faisal Ridho
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Faisal%20Ridho&fontSize=70&fontAlignY=38&desc=Web3%20Engineer%20%7C%20Smart%20Contract%20Security&descAlignY=58&animation=twinkling" width="100%" alt="Faisal Ridho"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=00F7FF&center=true&vCenter=true&width=700&lines=Web3+Engineer;Smart+Contract+Security+Researcher;Solidity+%C2%B7+EVM+%C2%B7+Solana;7+Years+in+Web3" alt="Web3 Engineer, Smart Contract Security Researcher, Solidity EVM Solana"/>
+
+<img src="https://komarev.com/ghpvc/?username=faisalridhomp&color=00f7ff&style=flat-square&label=Profile+views" alt="Profile views"/>
+<a href="https://x.com/0xfrrr"><img src="https://img.shields.io/badge/X-%400xfrrr-000000?style=for-the-badge&logo=x&logoColor=white" alt="X @0xfrrr"/></a>
+
+</div>
 
 Web3 engineer and smart contract security researcher from Indonesia.
 7 years in Web3, focused on Solidity/EVM security, Solana tooling and
@@ -8,7 +17,30 @@ I build small, sharp tools that answer expensive questions cheaply:
 is this contract upgradeable, can this mint be inflated, is this token
 actually sellable. Read-only, no wallet connect, plain-language verdicts.
 
-## Featured work
+## 🛠️ Stack
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white" alt="Solidity"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/BNB_Chain-F0B90B?style=for-the-badge&logo=binance&logoColor=black" alt="BNB Chain"/>
+<img src="https://img.shields.io/badge/Solana-9945FF?style=for-the-badge&logo=solana&logoColor=white" alt="Solana"/>
+<img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white" alt="Ethereum"/>
+
+</div>
+
+## 🚀 Featured work
+
+<div align="center">
+
+<a href="https://github.com/faisalridhomp/agent-id-hub"><img src="https://github-readme-stats.vercel.app/api/pin/?username=faisalridhomp&repo=agent-id-hub&theme=tokyonight&hide_border=true" alt="agent-id-hub"/></a>
+<a href="https://github.com/faisalridhomp/evm-contract-risk-scanner"><img src="https://github-readme-stats.vercel.app/api/pin/?username=faisalridhomp&repo=evm-contract-risk-scanner&theme=tokyonight&hide_border=true" alt="evm-contract-risk-scanner"/></a>
+<a href="https://github.com/faisalridhomp/solana-mint-safety-checker"><img src="https://github-readme-stats.vercel.app/api/pin/?username=faisalridhomp&repo=solana-mint-safety-checker&theme=tokyonight&hide_border=true" alt="solana-mint-safety-checker"/></a>
+<a href="https://github.com/faisalridhomp/cek-dulu"><img src="https://github-readme-stats.vercel.app/api/pin/?username=faisalridhomp&repo=cek-dulu&theme=tokyonight&hide_border=true" alt="cek-dulu"/></a>
+
+</div>
 
 - **[agent-id-hub](https://github.com/faisalridhomp/agent-id-hub)** —
   Solidity (BNB Chain). Daily check-in streaks, tip-by-name payments and
@@ -36,7 +68,7 @@ actually sellable. Read-only, no wallet connect, plain-language verdicts.
   first-come-first-served free-mint race toolkit for BNB Chain: eager
   previews, multi-RPC, two parallel layers.
 
-## Focus
+## 🎯 Focus
 
 - **Smart contract security** — EVM invariant hunting, proxy/upgrade risk,
   owner-power analysis, proof-of-concept driven bug reports.
@@ -45,6 +77,23 @@ actually sellable. Read-only, no wallet connect, plain-language verdicts.
 - **Agent infrastructure** — on-chain agent identity, agentic wallets,
   race-speed execution tooling on BNB Chain.
 
-## Find me
+## 📊 GitHub stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=faisalridhomp&show_icons=true&theme=tokyonight&hide_border=true&count_private=false" alt="GitHub stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=faisalridhomp&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+
+<img src="https://streak-stats.demolab.com?user=faisalridhomp&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+
+</div>
+
+## 📫 Find me
 
 - X: [@0xfrrr](https://x.com/0xfrrr)
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%" alt=""/>
+
+</div>
