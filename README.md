@@ -30,6 +30,14 @@ actually sellable. Read-only, no wallet connect, plain-language verdicts.
 <img src="https://img.shields.io/badge/BNB_Chain-F0B90B?style=for-the-badge&logo=binance&logoColor=black" alt="BNB Chain"/>
 <img src="https://img.shields.io/badge/Solana-9945FF?style=for-the-badge&logo=solana&logoColor=white" alt="Solana"/>
 <img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white" alt="Ethereum"/>
+<img src="https://img.shields.io/badge/Foundry-000000?style=for-the-badge&logoColor=white" alt="Foundry"/>
+<img src="https://img.shields.io/badge/Move-4A9EFF?style=for-the-badge&logoColor=white" alt="Move"/>
+<img src="https://img.shields.io/badge/Cairo-FF6B35?style=for-the-badge&logoColor=white" alt="Cairo"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
 
 </div>
 
@@ -77,6 +85,22 @@ actually sellable. Read-only, no wallet connect, plain-language verdicts.
 - **[fastmint-agentic-wallet](https://github.com/faisalridhomp/fastmint-agentic-wallet)** —
   first-come-first-served free-mint race toolkit for BNB Chain: eager
   previews, multi-RPC, two parallel layers.
+- **[foundry-security-lab](https://github.com/faisalridhomp/foundry-security-lab)** —
+  Foundry exploit lab: reentrancy, tx.origin auth, unchecked calls and
+  broken access control, each with a vulnerable contract, a working
+  exploit test and the fixed version. Fuzz tests included.
+- **[move-token-vault](https://github.com/faisalridhomp/move-token-vault)** —
+  Move (Sui/Aptos style) token vault with capability-based admin,
+  deposit/withdraw accounting and unit tests.
+- **[cairo-contract-lab](https://github.com/faisalridhomp/cairo-contract-lab)** —
+  Cairo (Starknet) contract lab built with Scarb: storage, events,
+  access checks and Cairo tests.
+- **[web3-dashboard-nextjs](https://github.com/faisalridhomp/web3-dashboard-nextjs)** —
+  Next.js + React + TypeScript dashboard showing live BNB Chain and
+  Solana headline stats over public RPC, no wallet connect, no API key.
+- **[docker-postgres-infra](https://github.com/faisalridhomp/docker-postgres-infra)** —
+  Docker Compose stack on Linux: PostgreSQL, Redis and a small Python
+  API with init schema, healthchecks and env-based config.
 
 ## 🎯 Focus
 
